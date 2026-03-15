@@ -1,0 +1,263 @@
+/* .sayak-bot-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  background-color: #e6eaedee;
+  position: relative;
+}
+
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+}
+
+.video-player {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  z-index: 1;
+}
+
+.input-container {
+  position: absolute;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 10;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.message-input {
+  padding: 12px 16px;
+  font-size: 16px;
+  border: 2px solid #4a5568;
+  border-radius: 8px;
+  outline: none;
+  width: 300px;
+  background-color: #fff;
+  transition: border-color 0.3s ease;
+}
+
+.message-input:focus {
+  border-color: #4299e1;
+}
+
+.message-input::placeholder {
+  color: #a0aec0;
+}
+
+.send-button {
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+  white-space: nowrap;
+}
+
+.send-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+}
+
+.send-button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 10px rgba(102, 126, 234, 0.4);
+}
+
+
+.loader {
+  width: 18px;
+  height: 18px;
+  border: 3px solid white;
+  border-top: 3px solid transparent;
+  border-radius: 50%;
+  display: inline-block;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.send-button {
+  background: #4f46e5;
+  color: white;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.send-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.sayak-bot-container {
+  position: relative;
+}
+
+.sayak-logo {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  width: 180px;
+  height: auto;
+  z-index: 10;
+} */
+
+body{
+  margin:0;
+  font-family: "Inter", sans-serif;
+  background:#e6eaedee;
+}
+
+/* MAIN CONTAINER */
+
+.sayak-bot-container{
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#e6eaed,#dfe5ea);
+}
+
+/* LOGO */
+
+.logo{
+  position:absolute;
+  top:30px;
+  left:40px;
+  width:120px;
+}
+
+/* CARD */
+
+.bot-card{
+  width:420px;
+  height:720px;
+  background:white;
+  border-radius:20px;
+  box-shadow:0 20px 60px rgba(0,0,0,0.15);
+  display:flex;
+  flex-direction:column;
+  justify-content:space-between;
+  align-items:center;
+  overflow:hidden;
+}
+
+/* VIDEO */
+
+.avatar-video{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+
+/* INPUT AREA */
+
+.chat-input-wrapper{
+  position:absolute;
+  bottom:40px;
+  display:flex;
+  gap:12px;
+  width:340px;
+}
+
+/* INPUT */
+
+.chat-input{
+  flex:1;
+  padding:14px;
+  border-radius:10px;
+  border:none;
+  background:#f1f3f5;
+  font-size:14px;
+  outline:none;
+}
+
+/* BUTTON */
+
+.ask-btn{
+  padding:14px 20px;
+  border:none;
+  border-radius:10px;
+  background:linear-gradient(135deg,#5b6cff,#7b61ff);
+  color:white;
+  font-weight:600;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.ask-btn:hover{
+  transform:translateY(-2px);
+  box-shadow:0 10px 20px rgba(123,97,255,0.3);
+}
+
+.ask-btn:disabled{
+  opacity:0.6;
+}
+
+
+.page-layout{
+  display:grid;
+  grid-template-columns: 1fr 450px 1fr;
+  align-items:center;
+  height:100vh;
+}
+
+/* LEFT PANEL */
+
+.left-panel {
+    padding-left: 151px;
+    max-width: 356px;
+}
+
+.left-panel h2{
+  font-size:32px;
+  color:#4f46e5;
+}
+
+.left-panel p{
+  color:#666;
+  margin-top:10px;
+  line-height:1.6;
+}
+
+/* RIGHT PANEL */
+
+.right-panel{
+  display:flex;
+  flex-direction:column;
+  gap:20px;
+  padding-right:60px;
+  padding-left:10px;
+}
+
+.feature{
+  padding:18px;
+  background:white;
+  border-radius:12px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.08);
+  font-weight:500;
+}
+
+.bot-card{
+  width:460px;
+}
+
